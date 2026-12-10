@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #0b1020; color: #eaf0ff; font-family: Inter, Arial, sans-serif; }
+header { display:flex; gap:14px; align-items:center; padding:22px max(6vw,24px); background:#111a30; border-bottom:1px solid #263451; }
+.brand { font-weight:900; letter-spacing:2px; color:#6ee7d8; }
+header span { color:#c6d2e8; }
+main { min-height:100vh; }
+.hero { padding:76px 6vw 54px; background:radial-gradient(ellipse at top right,#1c4560 0,#101a32 48%,#0b1020 100%); }
+.eyebrow { color:#6ee7d8; font-size:12px; letter-spacing:2px; font-weight:700; }
+h1 { max-width:760px; font-size:clamp(36px,6vw,66px); line-height:1.04; margin:18px 0; }
+h1 em { color:#6ee7d8; font-style:normal; }
+.hero > p:not(.eyebrow) { color:#aab8d0; font-size:17px; }
+form { margin-top:30px; max-width:850px; display:grid; grid-template-columns:1fr auto; gap:12px; }
+input,select { background:#111c33; border:1px solid #354563; color:#fff; border-radius:9px; padding:16px; font-size:15px; }
+button { border:0; border-radius:9px; padding:0 24px; background:#6ee7d8; color:#07151d; font-weight:800; cursor:pointer; }
+button:disabled { opacity:.6; }
+.filters { grid-column:1/-1; display:flex; gap:10px; }
+.filters select { min-width:160px; padding:11px; }
+.results { padding:38px 6vw; max-width:1100px; }
+.result-head { display:flex; align-items:baseline; justify-content:space-between; gap:15px; }
+.result-head h2 { font-size:24px; }
+.result-head span,.meta,.disclaimer { color:#8fa1bd; }
+.paper { border:1px solid #263653; background:#111a2d; border-radius:12px; padding:22px; margin:16px 0; }
+.paper h3 { margin:10px 0; color:#dffcf8; }
+.paper p { color:#b8c5da; line-height:1.6; }
+.paper footer { display:flex; justify-content:space-between; gap:10px; color:#8fa1bd; font-size:13px; }
+.meta { font-size:12px; }
+.empty { padding:30px; border:1px dashed #354563; border-radius:12px; color:#8fa1bd; text-align:center; }
+.disclaimer { display:block; padding:0 6vw 30px; }
+@media(max-width:650px) { form { grid-template-columns:1fr; } button { padding:15px; } .filters { flex-wrap:wrap; } .paper footer { display:block; } }
